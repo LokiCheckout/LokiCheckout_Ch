@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 03 December 2026
+### Fixed
+- Fixed Swiss checkout address labels that appeared in English instead of the store’s configured language (Swiss German, French, or Italian).
+
 ## [1.0.0] - 27 November 2026
 ### Added
 - Swiss (CH) address settings for the Loki Checkout: street fields labelled Street Name, Housenumber and Addition, a 4-digit postcode field with input mask, and the region field labelled Canton
@@ -14,4 +18,3 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - The Swiss settings now apply to both billing and shipping addresses, through the new address-specific and country-specific layout handles
-
