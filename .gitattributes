@@ -1,0 +1,10 @@
+/.ai export-ignore
+/.gitattributes export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/.gitlab-ci export-ignore
+/.gitlab-ci.yml export-ignore
+/.gitlab-ci-local-env export-ignore
+/.yireo-extension-builder.json export-ignore
+/MODULE.json export-ignore
+/Test export-ignore
